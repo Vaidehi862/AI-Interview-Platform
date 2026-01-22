@@ -156,7 +156,7 @@ Please add tests for new functionality and follow existing code styles.
 This project currently has no explicit license file. If you want to open source it, consider adding an MIT or Apache-2.0 LICENSE file.
 
 ## Maintainer & contact
-Maintainer: Shravan250 (GitHub profile: https://github.com/Shravan250)
+Maintainer: Vaidehi862 (GitHub profile: https://github.com/Vaidehi862)
 
 ## Acknowledgements
 - Final year project
